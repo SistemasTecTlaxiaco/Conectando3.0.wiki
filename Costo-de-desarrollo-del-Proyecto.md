@@ -1,0 +1,6 @@
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/aefb0fe6-f3f3-40fb-8632-0b4e80b0279d)
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/0e519c2a-d22c-4bde-bb72-e84227a2868c)
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/b4392869-b699-449b-a928-0e557c67dfb4)
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/117004f8-ed1b-41ca-bb64-c4096cc4d61a)
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/3b3e8b1c-3a16-4b1c-a4b2-aee418a745ea)
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/0fb2a740-7bc6-4296-a2f3-f378eff68bcd)
