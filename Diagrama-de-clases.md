@@ -1,1 +1,1 @@
-![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/6fbb10b6-80a8-4f42-9f41-978bdd1f0fb6)
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/7c544a4c-ee3c-42c4-b11a-2cf2225c5120)
