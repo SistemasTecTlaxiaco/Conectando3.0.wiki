@@ -1,0 +1,9 @@
+Esta documentación refleja el riguroso proceso llevado a cabo en el desarrollo de nuestra aplicación. Desde la concepción hasta la implementación, se ha seguido un enfoque estructurado para garantizar que el producto final cumpla con los requisitos del cliente y esté alineado con los estándares y normas establecidos en la industria de desarrollo de software.
+
+El Documento de Requisitos del Software (DRS) sirvió como piedra angular, capturando los requisitos esenciales mediante un diálogo directo con el cliente. Se identificaron actores clave y se definieron casos de uso para esbozar el funcionamiento central de la plataforma.
+
+La creación del Documento de Requisitos de Arquitectura (DRA) marcó la transición a la fase técnica. Desde la definición del alcance hasta la formalización de la base de datos y la implementación del Modelo Vista Controlador, cada componente técnico se estructuró meticulosamente. La elaboración de MOKUPS, diagramas de clases y de secuencia contribuyeron a visualizar el producto final.
+
+Las pruebas finales y la gestión socioeconómica se convirtieron en una parte integral del proceso. Contratos, actas y un plan de calidad aseguraron una relación de colaboración sólida entre el equipo de desarrollo y el cliente. Los sprints, la gestión de costos y la consideración de herramientas para el despliegue web completaron la implementación técnica.
+
+Este viaje, aunque desafiante, culminó con éxito. La aplicación resultante no solo cumplió con las expectativas del cliente, sino que también se convirtió en una herramienta valiosa para satisfacer una necesidad específica. Este proceso, aunque puede parecer extenso, es esencial para administrar de manera eficiente el tiempo y los recursos, garantizando resultados esperados y, en última instancia, una experiencia remunerativa para todas las partes involucradas. En resumen, la dedicación a un proceso estructurado y eficiente es ineludible y, a su vez, gratificante.
