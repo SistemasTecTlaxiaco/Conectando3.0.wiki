@@ -6,7 +6,7 @@ ___
 
 ## [Producto DRS ]()
 ## [Portada ](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Portada)
-## [Indice] (https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Indice)
+## [Indice](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Indice)
 ## [Lista de figuras]
 ## [Lista de tablas]
 ## [Introducción](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Introduccion)
