@@ -6,7 +6,7 @@ ___
 
 ## [Producto DRS ]()
 ## [Portada ](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Portada)
-## [Indice]
+## [Indice] (https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Indice)
 ## [Lista de figuras]
 ## [Lista de tablas]
 ## [Introducción](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Introduccion)
@@ -23,3 +23,17 @@ ___
 ## [Casos de uso del sistema](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Casos-de-Uso-del-Sistema)
 ## [Requisitos No Funcionales](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Requisitos-No-funcionales)
 ## [Matriz de Rastreabilidad](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Matriz-de-Rastreabilidad)
+## [RoadMap](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/RoadMap)
+## [Plan de calidad ](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Plan-de-Calidad)
+## [Costo de desarrollo del Proyecto](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Costo-de-desarrollo-del-Proyecto)
+## [Rol y perfil del Equipo de Desarrollo](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Participantes-del-Proyecto)
+## [Diagrama de clase](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Diagrama-de-clases)
+## [Repositorio de Desarrollo]
+## [Metodologia de Desarrollo](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Metodologia-de-Desarrollo)
+## [Sprint 1]
+## [Sprint 2]
+## [Sprint 3]
+## [Sprint 4]
+## [ Conclusion](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Conclusion)
+## [Anexos Cierre (Acta de acuerdo de las Reuniones)]
+## [Acronimos](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Acronimos)
