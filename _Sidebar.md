@@ -7,8 +7,8 @@ ___
 ## [Producto DRS ]()
 ## [Portada ](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Portada)
 ## [Indice](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Indice)
-## [Lista de figuras]
-## [Lista de tablas]
+## [Lista de figuras](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Lista-de-figuras)
+## [Lista de tablas](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Lista-de-tablas)
 ## [Introducción](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Introduccion)
 ## [Participantes del Proyecto](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Participantes-del-Proyecto)
 ## [Descripcion del sistema actual](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Descripcion-del-sistema-actual)
