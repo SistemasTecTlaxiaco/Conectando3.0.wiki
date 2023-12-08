@@ -14,7 +14,7 @@ ___
 ## [Descripcion del sistema actual](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Descripcion-del-sistema-actual)
 ## [Modelo de Negocio en Canvas](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Modelo-de-Negocio-en-Canvas)
 ## [Objetivo del Sistema](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Objetivo-del-Sistema)
-## [Contrato de lanzamiendo del equipo de desarrollo]
+## [Contrato de lanzamiendo del equipo de desarrollo](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Contrato-de-lanzamiento)
 ## [Catalogo de requisitos del sistema](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Catalogo-de-requisitos-del-sistema)
 ## [Requisitos de almacenamiento de informacion](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Requisitos-de-almacenamiento-de-informacion)
 ## [Requisitos Funcionales](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Requisitos-Funcionales)
@@ -28,7 +28,7 @@ ___
 ## [Costo de desarrollo del Proyecto](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Costo-de-desarrollo-del-Proyecto)
 ## [Rol y perfil del Equipo de Desarrollo](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Participantes-del-Proyecto)
 ## [Diagrama de clase](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Diagrama-de-clases)
-## [Repositorio de Desarrollo]
+## [Repositorio de Desarrollo](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Repositorio-de-desarrollo)
 ## [Metodologia de Desarrollo](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Metodologia-de-Desarrollo)
 ## [Sprint 1]
 ## [Sprint 2]
