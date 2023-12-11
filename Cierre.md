@@ -1,0 +1,5 @@
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/9db16043-c516-4092-bffb-204e964d28cf)
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/8a544c69-7807-4b2f-a9e5-4af05b6065ca)
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/bbd8f18a-37cb-4812-9f20-b84ac5303fd5)
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/52d57e22-8b74-4a29-aee7-6001adf19f38)
+![WhatsApp Image 2023-12-10 at 11 55 57 PM](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/7539ef4f-5eca-4a62-81fc-78ba690d8699)
