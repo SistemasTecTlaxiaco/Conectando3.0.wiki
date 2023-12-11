@@ -35,5 +35,5 @@ ___
 ## [Sprint 3](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Sprint-3)
 ## [Sprint 4]( https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Sprint-4)
 ## [ Conclusion](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Conclusion)
-## [Anexos Cierre (Acta de acuerdo de las Reuniones)]
+## [Anexos Cierre (Acta de acuerdo de las Reuniones)](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Cierre)
 ## [Acronimos](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Acronimos)
