@@ -10,3 +10,9 @@ Historia de Usuario 1: Como usuario, quiero registrarme en la plataforma para ac
 ![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/0b5edb25-e31a-403d-8c0f-99e2c391299c)
 
 ![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/63e6542c-5bf4-4a82-bb76-d6d2bdaabd82)
+
+## Pruebas 
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/a8b1ffb1-c3bd-4a2a-9a84-a8bc3e437310)
+![image](https://github.com/SistemasTecTlaxiaco/Conectando3.0/assets/71900974/5e7aa708-e3b5-4324-9c78-cc95f6652a9e)
+
+
