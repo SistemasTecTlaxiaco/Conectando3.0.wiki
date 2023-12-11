@@ -30,10 +30,10 @@ ___
 ## [Diagrama de clase](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Diagrama-de-clases)
 ## [Repositorio de Desarrollo](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Repositorio-de-desarrollo)
 ## [Metodologia de Desarrollo](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Metodologia-de-Desarrollo)
-## [Sprint 1]
-## [Sprint 2]
-## [Sprint 3]
-## [Sprint 4]
+## [Sprint 1] (https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Sprint-1)
+## [Sprint 2] (https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Sprint-2)
+## [Sprint 3] (https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Sprint-3)
+## [Sprint 4] ( https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Sprint-4)
 ## [ Conclusion](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Conclusion)
 ## [Anexos Cierre (Acta de acuerdo de las Reuniones)]
 ## [Acronimos](https://github.com/SistemasTecTlaxiaco/Conectando3.0/wiki/Acronimos)
